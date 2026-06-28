@@ -1,0 +1,167 @@
+/* Reset & base */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #0d0d0d 0%, #212121 100%);
+    color: #f0f0f0;
+    min-height: 100vh;
+}
+
+body {
+    min-height: 100vh;
+}
+
+/* Layout */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    background: linear-gradient(90deg, #ff6b6b, #ffd93d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.header nav a,
+.header nav button {
+    margin-left: 1rem;
+    color: #e0e0e0;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.header nav button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+/* Cards – glassmorphism */
+.product-card,
+.store-card {
+    background: rgba(255, 255, 255, 0.09);
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover,
+.store-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6);
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 0.75rem;
+}
+
+/* Grid for product cards */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Forms */
+.product-form,
+.auth-section {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    background: rgba(255, 255, 255, 0.07);
+    padding: 1.5rem;
+    border-radius: 12px;
+}
+
+input,
+textarea,
+button {
+    padding: 0.6rem;
+    border: none;
+    border-radius: 6px;
+}
+
+input,
+textarea {
+    background: rgba(255,255,255,0.1);
+    color: #f0f0f0;
+    font-family: 'Inter', sans-serif;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #aaa;
+}
+
+button {
+    background: #ff6b6b;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #e05555;
+}
+
+button:disabled {
+    background: #555;
+    cursor: not-allowed;
+}
+
+.error {
+    color: #ff6b6b;
+}
+
+/* Link‑style buttons */
+.link-btn {
+    background: none;
+    border: none;
+    color: #4fc3f7;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Description text */
+.description {
+    text-align: center;
+    padding: 2rem 1rem 0;
+    color: #aaa;
+    font-size: 1.1rem;
+}
+
+/* Section headings */
+h2, h3 {
+    margin: 1.5rem 0 1rem;
+}
